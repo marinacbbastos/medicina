@@ -213,7 +213,7 @@ const DADOS_SITE = {
             label: "Formação & Afiliações",
             lines: [
               "Medicina · UFSJ (2023–2028 · 8º período)",
-              "Membro Acadêmica · ABN & SBN (2026–Atual)",
+              "Membra · ABN & SBN (2026–Atual)",
               "Ensino Médio no Brasil (CSA) e Portugal · Intercâmbio na Austrália"
             ]
           },
@@ -276,7 +276,7 @@ const DADOS_SITE = {
             id: "abn-sbn-2026",
             current: true,
             period: "MAR 2026 – ATUAL",
-            title: "Membro Acadêmica — Neurologia e Nefrologia",
+            title: "Membra — Neurologia e Nefrologia",
             institution: "Academia Brasileira de Neurologia (ABN) & Sociedade Brasileira de Nefrologia (SBN)",
             categories: ["extension"],
             impact: "Participação institucional nas sociedades nacionais de Neurologia e Nefrologia, alinhada à atuação em pesquisa clínica e extensão em doença renal crônica."
@@ -755,7 +755,7 @@ const DADOS_SITE = {
             label: "Education & Memberships",
             lines: [
               "MD Candidate · UFSJ (2023–2028 · 4th Year)",
-              "Student Member · ABN & SBN (2026–Present)",
+              "Member · ABN & SBN (2026–Present)",
               "High School in Brazil & Portugal · Exchange in Australia"
             ]
           },
@@ -818,7 +818,7 @@ const DADOS_SITE = {
             id: "abn-sbn-2026",
             current: true,
             period: "MAR 2026 – PRESENT",
-            title: "Student Member — Neurology & Nephrology",
+            title: "Member — Neurology & Nephrology",
             institution: "Brazilian Academy of Neurology (ABN) & Brazilian Society of Nephrology (SBN)",
             categories: ["extension"],
             impact: "Institutional membership in Brazil's national neurology and nephrology societies, aligned with clinical research and chronic kidney disease outreach."
