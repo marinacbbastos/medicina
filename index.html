@@ -3,296 +3,214 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Marina Bastos | Medicina & Produção Científica</title>
-  <meta name="description" content="Portfólio acadêmico, artigos científicos, revisões de literatura e textos sobre Medicina por Marina Bastos." />
+  <title>Marina Castello Branco Bastos | Medicina & Pesquisa Clínica</title>
+  <meta
+    name="description"
+    id="meta-description"
+    content="Portfólio acadêmico, currículo e produção científica de Marina Castello Branco Bastos — Estudante de Medicina (UFSJ), pesquisa clínica, bioestatística e Medicina Baseada em Evidências."
+  />
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1" />
   <link rel="shortcut icon" href="favicon.svg?v=1" />
 
-  <!-- Tipografia Editorial, Acadêmica & Assinatura Manuscrita -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <!-- Tipografia Editorial & Científica: Lora, DM Sans e IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
 
-  <link rel="stylesheet" href="styles.css?v=20261112e" />
+  <!-- Folha exclusiva da Home (preserva styles.css intacto para links.html e indicacoes.html) -->
+  <link rel="stylesheet" href="home.css?v=20261207a" />
 </head>
-<body>
+<body id="home-app">
 
-  <!-- Barra de Navegação -->
-  <header class="site-header" id="topo">
-    <div class="container header-inner">
-      <a href="#topo" class="brand" aria-label="Início">
-        <span class="brand-monogram">MB</span>
-        <div class="brand-text">
-          <span class="brand-name" id="nav-nome">Marina Bastos</span>
-          <span class="brand-role">Medicina & Pesquisa</span>
-        </div>
+  <!-- Barra de Navegação Superior Fixa e Discreta -->
+  <header class="topbar" id="topo">
+    <div class="wrap topbar-inner">
+      <a href="#visao-geral" class="brand-link" id="brand-home-link" aria-label="Marina Castello Branco Bastos">
+        <span class="brand-mark">MB</span>
+        <span class="brand-meta">
+          <span class="brand-name" id="nav-brand-name">Marina Bastos</span>
+          <span class="brand-role" id="nav-brand-role">Medicina &amp; Pesquisa</span>
+        </span>
       </a>
 
-      <nav class="main-nav" aria-label="Navegação Principal">
-        <a href="#artigos" class="nav-link">Meus Artigos</a>
-        <a href="#sobre" class="nav-link">Sobre Mim</a>
-        <a href="#indicacoes" class="nav-link">Minhas Indicações</a>
-        <a href="#contato" class="nav-link">Contato</a>
-        <a href="links.html" class="nav-link">Links (Bio)</a>
+      <nav class="view-tabs" role="tablist" aria-label="Visualizações da página">
+        <button
+          type="button"
+          class="view-tab-btn is-active"
+          id="tab-overview"
+          role="tab"
+          aria-selected="true"
+          aria-controls="panel-overview"
+          data-tab="overview"
+        >
+          Visão Geral
+        </button>
+        <button
+          type="button"
+          class="view-tab-btn"
+          id="tab-cv"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-cv"
+          data-tab="cv"
+        >
+          Currículo
+        </button>
       </nav>
 
-      <div class="header-actions">
-        <a href="#artigos" class="btn btn-outline btn-sm">Ver Meus Artigos</a>
+      <div class="topbar-right">
+        <a href="links.html" class="topbar-ext-link" id="nav-links-btn">
+          <span id="nav-links-label">Links</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <button
+          type="button"
+          class="lang-switch"
+          id="lang-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Alternar idioma entre Português e Inglês"
+        >
+          <span class="lang-opt is-active" id="lang-opt-pt">PT</span>
+          <span class="lang-opt" id="lang-opt-en">EN</span>
+        </button>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- Seção Hero / Apresentação Editorial Humanizada -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="hero-profile-intro">
-            <div class="hero-avatar-ring">
-              <img
-                src="https://github.com/marinacbbastos.png"
-                alt="Foto de Marina Castello Branco Bastos"
-                class="hero-avatar-img"
-              />
-            </div>
-            <div class="hero-profile-meta">
-              <div class="eyebrow-badge">
-                <span class="eyebrow-dot"></span>
-                <span id="hero-subtitulo">Estudante de Medicina (UFSJ) & Pesquisa Científica</span>
-              </div>
-              <p class="hero-location-tag">Belo Horizonte & São João del Rei, MG</p>
-            </div>
-          </div>
-
-          <h1 class="hero-title">
-            Ciência médica, raciocínio clínico e <span class="serif-italic">cuidado humanizado.</span>
-          </h1>
-
-          <p class="hero-lead" id="hero-resumo">
-            Olá! Eu sou a Marina, estudante de Medicina na UFSJ. Criei este espaço para reunir os artigos científicos dos quais participei, compartilhar um pouco da minha trajetória e deixar indicações que fizeram diferença na minha formação.
-          </p>
-
-          <div class="hero-cta-group">
-            <a href="#artigos" class="btn btn-primary">
-              Ver Meus Artigos
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-            <a href="#indicacoes" class="btn btn-outline">Minhas Indicações</a>
-            <a href="#sobre" class="btn btn-secondary">Sobre Mim</a>
-          </div>
-
-          <div class="hero-quick-links" id="hero-links">
-            <!-- Preenchido dinamicamente via dados.js -->
-          </div>
+  <main class="main-stage">
+    <div class="wrap">
+      <!-- ABA 1: VISÃO GERAL (BENTO GRID MINIMALISTA) -->
+      <section
+        class="view-panel"
+        id="panel-overview"
+        role="tabpanel"
+        aria-labelledby="tab-overview"
+      >
+        <div class="bento-grid" id="bento-root">
+          <!-- Renderizado dinamicamente por script.js em PT ou EN -->
         </div>
+      </section>
 
-        <!-- Card de Artigo em Destaque no Hero -->
-        <aside class="hero-featured-wrapper" aria-label="Publicação em destaque">
-          <div class="featured-card" id="hero-destaque-card">
-            <!-- Preenchido dinamicamente via script.js -->
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Seção de Artigos & Publicações -->
-    <section class="articles-section section-padding" id="artigos">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Minha Produção Científica</span>
-            <h2 class="section-title">Meus Artigos & Publicações</h2>
-          </div>
-          <p class="section-subtitle">
-            Selecione uma categoria ou pesquise por tema, área médica ou palavra-chave para ler os estudos dos quais participei.
-          </p>
-        </div>
-
-        <!-- Barra de Filtro e Busca -->
-        <div class="articles-toolbar">
-          <div class="category-filters" id="filtros-categoria" role="tablist" aria-label="Filtrar artigos por categoria">
-            <!-- Botões gerados dinamicamente -->
-          </div>
-
-          <div class="search-box">
-            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-            <input
-              type="search"
-              id="input-busca"
-              placeholder="Buscar por título, tema ou área..."
-              aria-label="Buscar artigos"
-            />
-          </div>
-        </div>
-
-        <!-- Contador de resultados -->
-        <div class="articles-meta-bar">
-          <span id="contador-artigos">Carregando publicações...</span>
-        </div>
-
-        <!-- Grade de Artigos -->
-        <div class="articles-grid" id="lista-artigos">
-          <!-- Cards de artigos inseridos via script.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Seção Sobre Mim & Trajetória Acadêmica -->
-    <section class="about-section section-padding" id="sobre">
-      <div class="container">
-        <div class="about-grid">
-          <!-- Coluna Esquerda: Carta Pessoal (Sobre Mim) e Áreas de Interesse -->
-          <div class="about-bio-col about-letter-card">
-            <div class="letter-header">
-              <img
-                src="https://github.com/marinacbbastos.png"
-                alt="Marina Castello Branco Bastos"
-                class="letter-avatar"
-              />
-              <div>
-                <span class="section-kicker">Minha História</span>
-                <h2 class="section-title" id="sobre-nome">Sobre mim</h2>
-              </div>
+      <!-- ABA 2: CURRÍCULO (LINHA DO TEMPO CURADA) -->
+      <section
+        class="view-panel"
+        id="panel-cv"
+        role="tabpanel"
+        aria-labelledby="tab-cv"
+        hidden
+      >
+        <div class="cv-header-card">
+          <div class="cv-header-top">
+            <div>
+              <span class="mono-kicker" id="cv-kicker">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20v-6M6 20V10M18 20V4"/></svg>
+                <span id="cv-kicker-text">Trajetória Curada</span>
+              </span>
+              <h1 class="cv-title" id="cv-title">Currículo &amp; Linha do Tempo</h1>
+              <p class="cv-subtitle" id="cv-subtitle"></p>
             </div>
 
-            <blockquote class="editorial-quote" id="sobre-frase">
-              "Acredito em uma Medicina que une o rigor da ciência à escuta atenta e ao cuidado individualizado de cada paciente."
-            </blockquote>
+            <button type="button" class="btn btn-sage" id="btn-print-cv-tab">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+              <span id="btn-print-cv-tab-label">Baixar / Imprimir Currículo</span>
+            </button>
+          </div>
 
-            <div class="about-text" id="sobre-texto">
-              <p>Sou de Belo Horizonte (MG) e curso Medicina na Universidade Federal de São João del Rei (UFSJ). Ao longo da graduação, tenho direcionado meus estudos para a prática clínica baseada em evidências, a leitura crítica da literatura médica e a produção de revisões sistemáticas e meta-análises.</p>
-              <p>Antes da faculdade, estudei no Colégio Santo Antônio e no Bernoulli, em Belo Horizonte, além de ter cursado dois anos do ensino médio em Portugal e três meses de estudos no Gold Coast Learning Centre, na Austrália. O convívio com diferentes contextos culturais e sistemas de ensino contribuiu para a minha rotina de estudos, para o domínio do inglês e para a facilidade de comunicação, aspectos que hoje me ajudam tanto no cuidado ao paciente quanto na participação em grupos de pesquisa.</p>
+          <div class="cv-toolbar">
+            <div class="filter-pills" id="cv-filters" role="group" aria-label="Filtros do currículo">
+              <!-- Botões de filtro gerados dinamicamente -->
             </div>
-
-            <div class="interests-block">
-              <h3 class="subsection-title">Minhas Áreas de Interesse</h3>
-              <div class="tags-cloud" id="lista-interesses">
-                <!-- Tags inseridas via script.js -->
-              </div>
-            </div>
-          </div>
-
-          <!-- Coluna Direita: Linha do Tempo / Atuação -->
-          <div class="about-timeline-col">
-            <div class="timeline-card">
-              <h3 class="timeline-heading">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-                Minha Formação & Trajetória
-              </h3>
-              <div class="timeline-list" id="lista-trajetoria">
-                <!-- Itens da trajetória inseridos via script.js -->
-              </div>
-            </div>
+            <span class="cv-count" id="cv-count"></span>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Seção de Indicações Acadêmicas -->
-    <section class="recommendations-section section-padding" id="indicacoes">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">O Que Uso e Recomendo</span>
-            <h2 class="section-title">Minhas Indicações</h2>
-          </div>
-          <p class="section-subtitle">
-            Cursos e grupos de estudo que fizeram diferença na minha formação em Medicina e pesquisa científica.
-          </p>
+        <div id="cv-timeline-root">
+          <!-- Linha do tempo renderizada dinamicamente -->
         </div>
-
-        <div class="recommendations-list" id="lista-indicacoes">
-          <!-- Inserido dinamicamente via script.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Seção de Contato & Links Acadêmicos -->
-    <section class="contact-section section-padding" id="contato">
-      <div class="container">
-        <div class="contact-box">
-          <div class="contact-content">
-            <span class="section-kicker">Contato & Redes Acadêmicas</span>
-            <h2 class="section-title">Vamos conversar ou colaborar em pesquisas?</h2>
-            <p class="contact-description">
-              Estou aberta a convites para projetos de iniciação científica, revisões colaborativas, ligas acadêmicas, eventos médicos e trocas de experiências.
-            </p>
-          </div>
-
-          <div class="contact-links-grid" id="contato-links">
-            <!-- Links gerados via script.js -->
-          </div>
-        </div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
-  <!-- Rodapé -->
+  <!-- Rodapé Discreto -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-left">
-        <span class="brand-monogram brand-monogram-sm">MB</span>
-        <p>© <span id="ano-atual"></span> <strong id="footer-nome">Marina Bastos</strong> · Medicina & Produção Científica.</p>
-      </div>
-      <div class="footer-right">
-        <a href="#topo" class="back-to-top">Voltar ao topo ↑</a>
+    <div class="wrap footer-inner">
+      <p>
+        &copy; <span id="ano-atual">2026</span>
+        <strong id="footer-nome">Marina Castello Branco Bastos</strong>
+        &middot; <span id="footer-note">Medicina &amp; Pesquisa Clínica · UFSJ</span>
+      </p>
+      <div class="footer-links">
+        <a href="midia-kit.html" id="footer-midiakit-link">Mídia Kit</a>
+        <a href="links.html" id="footer-links-link">Links</a>
+        <a href="referencias.bib" target="_blank" rel="noopener noreferrer">BibTeX</a>
+        <a href="#topo" id="footer-top-link">Topo</a>
       </div>
     </div>
   </footer>
 
-  <!-- Modal de Leitura Completa do Artigo -->
-  <div class="article-modal-backdrop" id="modal-artigo" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+  <!-- Folha Estruturada Exclusiva para Impressão / PDF do Currículo (PT ou EN) -->
+  <article class="cv-print-sheet" id="cv-print-sheet" aria-hidden="true"></article>
+
+  <!-- Modal de Leitura & Citação de Publicações -->
+  <div
+    class="article-modal-backdrop"
+    id="modal-artigo"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-titulo"
+  >
     <div class="article-modal-container">
       <header class="modal-topbar">
         <div class="modal-topbar-meta">
-          <span class="badge-category" id="modal-categoria">Categoria</span>
+          <span class="modal-cat-tag" id="modal-categoria"></span>
           <span class="modal-reading-time" id="modal-tempo"></span>
         </div>
         <div class="modal-topbar-actions">
-          <button type="button" class="btn-icon-action" id="btn-copiar-citacao" title="Copiar citação bibliográfica">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-            <span>Citar</span>
+          <button type="button" class="btn-modal-action" id="btn-copiar-citacao">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            <span id="modal-cite-label">Citar</span>
           </button>
-          <button type="button" class="btn-icon-action" id="btn-imprimir-artigo" title="Imprimir ou salvar como PDF">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
-            <span>PDF / Imprimir</span>
+          <button type="button" class="btn-modal-action" id="btn-imprimir-artigo">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+            <span id="modal-print-label">PDF / Imprimir</span>
           </button>
-          <button type="button" class="btn-close-modal" id="btn-fechar-modal" aria-label="Fechar leitura">
-            ✕
+          <button type="button" class="btn-close-modal" id="btn-fechar-modal" aria-label="Fechar janela">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
           </button>
         </div>
       </header>
 
       <article class="modal-article-body">
-        <div class="modal-article-header">
-          <p class="modal-journal" id="modal-veiculo"></p>
-          <h1 class="modal-title" id="modal-titulo"></h1>
-          <p class="modal-authors" id="modal-autores"></p>
-          <div class="modal-keywords" id="modal-palavras-chave"></div>
-        </div>
+        <p class="modal-journal" id="modal-veiculo"></p>
+        <h2 class="modal-title" id="modal-titulo"></h2>
+        <p class="modal-authors" id="modal-autores"></p>
+        <div class="modal-keywords" id="modal-palavras-chave"></div>
 
         <div class="modal-abstract-box">
-          <strong>Resumo:</strong>
+          <strong id="modal-abstract-label">Resumo</strong>
           <p id="modal-resumo"></p>
         </div>
 
-        <div class="modal-content-prose" id="modal-conteudo">
-          <!-- Conteúdo completo do artigo -->
-        </div>
+        <div class="modal-content-prose" id="modal-conteudo"></div>
 
         <footer class="modal-article-footer">
           <div class="citation-box">
-            <span class="citation-label">Como citar este trabalho:</span>
+            <span class="citation-label" id="modal-citation-label">Como citar este trabalho</span>
             <p class="citation-text" id="modal-citacao"></p>
           </div>
-          <div id="modal-link-externo-wrapper"></div>
+          <div class="modal-links-row" id="modal-link-externo-wrapper"></div>
         </footer>
       </article>
     </div>
   </div>
 
-  <!-- Carrega primeiro os dados e depois a lógica -->
-  <script src="dados.js?v=20261119b"></script>
-  <script src="script.js?v=20261119b"></script>
+  <script src="dados.js?v=20261207a"></script>
+  <script src="script.js?v=20261207a"></script>
 </body>
 </html>
