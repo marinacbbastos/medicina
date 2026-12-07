@@ -128,8 +128,12 @@ document.addEventListener("DOMContentLoaded", () => {
     tabCv.setAttribute("aria-selected", String(!isOverview));
 
     if (options.updateHash !== false && typeof history !== "undefined" && history.replaceState) {
-      const targetHash = isOverview ? "#visao-geral" : "#curriculo";
-      history.replaceState(null, "", targetHash);
+      if (isOverview) {
+        const cleanUrl = (window.location.pathname || "/") + (window.location.search || "");
+        history.replaceState(null, "", cleanUrl);
+      } else {
+        history.replaceState(null, "", "#curriculo");
+      }
     }
 
     if (!isOverview) {
@@ -816,6 +820,11 @@ document.addEventListener("DOMContentLoaded", () => {
     setActiveTab("overview", { scrollToTop: true });
   });
 
+  document.getElementById("footer-top-link").addEventListener("click", (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
   document.getElementById("lang-toggle").addEventListener("click", () => {
     setLanguage(state.lang === "pt" ? "en" : "pt");
   });
@@ -866,9 +875,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // Render inicial
+  // Render inicial (limpa #visao-geral se vier na URL)
   renderAll();
-  setActiveTab(state.activeTab, { updateHash: false });
+  const hasOverviewHash = (window.location.hash || "").toLowerCase() === "#visao-geral";
+  setActiveTab(state.activeTab, { updateHash: hasOverviewHash });
 });
 
 // ----------------------------------------------------------------------------

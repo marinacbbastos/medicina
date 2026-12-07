@@ -234,7 +234,7 @@ const DADOS_SITE = {
               "PRISMA & Cochrane",
               "Rayyan",
               "Séries Temporais / SUS",
-              "RoB 2 & QUADAS-2"
+              "RoB 2 & Newcastle-Ottawa"
             ]
           },
           languages: {
@@ -776,7 +776,7 @@ const DADOS_SITE = {
               "PRISMA & Cochrane",
               "Rayyan",
               "Time-Series / SUS",
-              "RoB 2 & QUADAS-2"
+              "RoB 2 & Newcastle-Ottawa"
             ]
           },
           languages: {
