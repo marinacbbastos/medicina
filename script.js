@@ -467,7 +467,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.getElementById("cv-kicker-text").textContent = cv.kicker;
     document.getElementById("cv-title").textContent = cv.title;
-    document.getElementById("cv-subtitle").textContent = cv.subtitle;
+    const cvSubEl = document.getElementById("cv-subtitle");
+    cvSubEl.textContent = cv.subtitle || "";
+    cvSubEl.hidden = !cv.subtitle;
     document.getElementById("btn-print-cv-tab-label").textContent = cv.btnPrint;
 
     const filtersContainer = document.getElementById("cv-filters");

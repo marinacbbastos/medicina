@@ -251,7 +251,7 @@ const DADOS_SITE = {
       curriculo: {
         kicker: "Trajetória Curada",
         title: "Currículo & Linha do Tempo",
-        subtitle: "Marcos principais em ordem cronológica reversa (atividades em andamento no topo), consolidados a partir do Lattes e LinkedIn.",
+        subtitle: "",
         btnPrint: "Baixar / Imprimir Currículo",
         countSingular: "marco exibido",
         countPlural: "marcos exibidos",
@@ -793,7 +793,7 @@ const DADOS_SITE = {
       curriculo: {
         kicker: "Curated Track Record",
         title: "Curriculum Vitae & Timeline",
-        subtitle: "Key milestones in reverse chronological order (ongoing roles first), consolidated from Lattes CV and LinkedIn.",
+        subtitle: "",
         btnPrint: "Download / Print CV",
         countSingular: "milestone shown",
         countPlural: "milestones shown",
