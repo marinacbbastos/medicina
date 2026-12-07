@@ -202,7 +202,6 @@ document.addEventListener("DOMContentLoaded", () => {
       { label: hero.quickLinks.lattes, href: links.lattes, external: true },
       { label: hero.quickLinks.orcid, href: links.orcid, external: true },
       { label: hero.quickLinks.linkedin, href: links.linkedin, external: true },
-      { label: hero.quickLinks.bibtex, href: links.bibtex, external: true },
       { label: hero.quickLinks.links, href: links.linktree, external: false }
     ];
 
@@ -261,42 +260,35 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
       </article>
 
-      <!-- 2. BLOCO DIVULGAÇÃO CIENTÍFICA (4 cols) -->
-      <aside class="bento-card bento-card--tinted scicomm-card span-4">
+      <!-- 2. BLOCO DIVULGAÇÃO CIENTÍFICA (4 cols — Verde-Sálvia Profundo) -->
+      <aside class="bento-card bento-card--sage scicomm-card span-4">
         <div>
           <div class="card-eyebrow-row">
             <span class="mono-kicker">${ICONS.radio}<span>${bento.divulgacao.kicker}</span></span>
           </div>
 
-          <div class="scicomm-metric">
-            <span class="scicomm-number">${bento.divulgacao.metricValue}</span>
-            <span class="scicomm-metric-label">${bento.divulgacao.metricLabel}</span>
-          </div>
+          <h2 class="scicomm-handle">${bento.divulgacao.title}</h2>
+          <p class="scicomm-desc">${bento.divulgacao.description}</p>
 
-          <div style="margin-top: 0.95rem;">
-            <h2 class="scicomm-handle">${bento.divulgacao.title}</h2>
-            <p class="scicomm-desc">${bento.divulgacao.description}</p>
-          </div>
-
-          <div class="scicomm-channels" style="margin-top: 0.95rem;">
+          <div class="scicomm-channels" style="margin-top: 1.15rem;">
             ${bento.divulgacao.channels.map((ch) => `<span class="mono-tag">${ch}</span>`).join("")}
           </div>
         </div>
 
         <div class="scicomm-actions">
-          <a href="${getMediaKitUrl()}" class="btn btn-sage btn-sm">
+          <a href="${getMediaKitUrl()}" class="btn btn-paper btn-sm">
             <span>${bento.divulgacao.ctaMediaKit}</span>
             ${ICONS.arrowUpRight}
           </a>
-          <a href="${links.instagram}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+          <a href="${links.instagram}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light btn-sm">
             <span>${bento.divulgacao.ctaInstagram}</span>
             ${ICONS.arrowUpRight}
           </a>
         </div>
       </aside>
 
-      <!-- 3. BLOCO PESQUISA & PRODUÇÃO CIENTÍFICA (7 cols) -->
-      <section class="bento-card span-7" aria-labelledby="bento-research-heading">
+      <!-- 3. BLOCO PESQUISA & PRODUÇÃO CIENTÍFICA (7 cols — Areia Quente) -->
+      <section class="bento-card bento-card--sand span-7" aria-labelledby="bento-research-heading">
         <div class="card-eyebrow-row">
           <span class="mono-kicker">${ICONS.microscope}<span>${bento.pesquisa.kicker}</span></span>
           <button type="button" class="card-action-link" data-go-cv-filter="research">
@@ -364,8 +356,8 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
       </section>
 
-      <!-- 5. FAIXA HORIZONTAL: ATUAÇÃO & PARCERIAS (12 cols) -->
-      <section class="bento-card span-12" aria-labelledby="bento-partners-heading">
+      <!-- 5. FAIXA HORIZONTAL: ATUAÇÃO & PARCERIAS (12 cols — Sálvia Suave) -->
+      <section class="bento-card bento-card--sage-soft span-12" aria-labelledby="bento-partners-heading">
         <div class="card-eyebrow-row">
           <span class="mono-kicker">${ICONS.briefcase}<span>${bento.parcerias.kicker}</span></span>
         </div>
@@ -405,8 +397,8 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
       </section>
 
-      <!-- 6. BLOCO COMPACTO: FORMAÇÃO, PRÊMIOS, FERRAMENTAS & IDIOMAS (12 cols) -->
-      <section class="bento-card bento-card--tinted span-12" aria-label="${bento.compacto.kicker}">
+      <!-- 6. BLOCO COMPACTO: FORMAÇÃO, PRÊMIOS, FERRAMENTAS & IDIOMAS (12 cols — Bronze-Areia Suave) -->
+      <section class="bento-card bento-card--bronze-soft span-12" aria-label="${bento.compacto.kicker}">
         <div class="card-eyebrow-row" style="margin-bottom: 1.15rem;">
           <span class="mono-kicker">${ICONS.layers}<span>${bento.compacto.kicker}</span></span>
         </div>
@@ -783,9 +775,6 @@ document.addEventListener("DOMContentLoaded", () => {
         `<a href="${meta.linkExterno}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"><span>${t.ui.openDoiBtn}</span>${ICONS.arrowUpRight}</a>`
       );
     }
-    linksHtml.push(
-      `<a href="${DADOS_SITE.shared.links.bibtex}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"><span>${t.ui.openBibtexBtn}</span>${ICONS.arrowUpRight}</a>`
-    );
 
     document.getElementById("modal-link-externo-wrapper").innerHTML = linksHtml.join("");
   }

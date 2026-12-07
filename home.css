@@ -2,15 +2,15 @@
    HOME EDITORIAL & BENTO GRID — MARINA CASTELLO BRANCO BASTOS
    Folha exclusiva para index.html (preserva styles.css intacto para links.html)
    Paleta: Off-white papel (#FBF8F3), Verde-Sálvia (#2D4F3E) e Bronze (#A86B4C)
-   Tipografia: Lora (títulos), DM Sans (interface/texto) e IBM Plex Mono (dados)
+   Tipografia: Lora (títulos) e DM Sans (interface, texto e rótulos em caixa alta)
    ============================================================================ */
 
 :root {
   --bg-paper: #FBF8F3;
   --bg-surface: #FFFDF9;
   --bg-sand: #F3EDE2;
-  --bg-sage-soft: #EAF1EC;
-  --bg-bronze-soft: #F6ECE6;
+  --bg-sage-soft: #E9F0EB;
+  --bg-bronze-soft: #F5ECE4;
 
   --ink-primary: #1F2622;
   --ink-secondary: #49554E;
@@ -25,7 +25,7 @@
 
   --font-serif: 'Lora', Georgia, serif;
   --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-mono: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
   --radius-sm: 10px;
   --radius-md: 16px;
@@ -292,6 +292,101 @@ button {
   background-color: #F7F3EB;
 }
 
+/* Alternância estética dos blocos do Bento Grid (paleta sálvia, areia e bronze suave) */
+.bento-card--sage {
+  background-color: var(--sage);
+  border-color: var(--sage);
+  color: #FBF8F3;
+}
+
+.bento-card--sage:hover {
+  border-color: var(--bronze);
+}
+
+.bento-card--sage .mono-kicker {
+  color: #E2CBB9;
+}
+
+.bento-card--sage .mono-kicker svg {
+  color: #E2CBB9;
+}
+
+.bento-card--sage .scicomm-handle {
+  color: #FFFDF9;
+}
+
+.bento-card--sage .scicomm-desc {
+  color: rgba(251, 248, 243, 0.84);
+}
+
+.bento-card--sage .mono-tag {
+  background-color: rgba(255, 253, 249, 0.1);
+  border-color: rgba(255, 253, 249, 0.24);
+  color: #FBF8F3;
+}
+
+.bento-card--sage .scicomm-actions {
+  border-top-color: rgba(255, 253, 249, 0.18);
+}
+
+.bento-card--sand {
+  background-color: var(--bg-sand);
+  border-color: #DFD5C5;
+}
+
+.bento-card--sand:hover {
+  border-color: var(--line-strong);
+}
+
+.bento-card--sand .research-item {
+  background-color: var(--bg-surface);
+  border-color: #E1D8C8;
+}
+
+.bento-card--sand .research-item:hover {
+  border-color: var(--bronze);
+}
+
+.bento-card--sage-soft {
+  background-color: var(--bg-sage-soft);
+  border-color: #CFE0D5;
+}
+
+.bento-card--sage-soft:hover {
+  border-color: #B4CEBD;
+}
+
+.bento-card--sage-soft .partner-pane {
+  background-color: var(--bg-surface);
+  border-color: #D2E1D7;
+}
+
+.bento-card--sage-soft .partner-pane:hover {
+  border-color: var(--sage);
+}
+
+.bento-card--bronze-soft {
+  background-color: var(--bg-bronze-soft);
+  border-color: #E4D4C6;
+}
+
+.bento-card--bronze-soft:hover {
+  border-color: #D5BEAB;
+}
+
+.bento-card--bronze-soft .compact-col {
+  border-right-color: #E2D1C3;
+}
+
+.bento-card--bronze-soft .mono-tag {
+  background-color: var(--bg-surface);
+  border-color: #E2D1C3;
+}
+
+.bento-card--bronze-soft .lang-row {
+  border-bottom-color: #DFCFC1;
+}
+
 .span-12 { grid-column: span 12; }
 .span-8 { grid-column: span 8; }
 .span-7 { grid-column: span 7; }
@@ -310,11 +405,11 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  font-family: var(--font-mono);
-  font-size: 0.71rem;
-  font-weight: 500;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   color: var(--sage);
 }
 
@@ -475,6 +570,28 @@ button {
   color: var(--bronze);
 }
 
+.btn-paper {
+  background-color: #FFFDF9;
+  color: var(--sage);
+  border-color: #FFFDF9;
+}
+
+.btn-paper:hover {
+  background-color: var(--bg-sand);
+  border-color: var(--bg-sand);
+}
+
+.btn-ghost-light {
+  background-color: transparent;
+  color: #FFFDF9;
+  border-color: rgba(255, 253, 249, 0.36);
+}
+
+.btn-ghost-light:hover {
+  border-color: #FFFDF9;
+  background-color: rgba(255, 253, 249, 0.1);
+}
+
 .btn-sm {
   font-size: 0.8rem;
   padding: 0.48rem 0.92rem;
@@ -509,42 +626,18 @@ button {
   gap: 1.15rem;
 }
 
-.scicomm-metric {
-  display: flex;
-  align-items: baseline;
-  gap: 0.55rem;
-  padding-bottom: 0.95rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.scicomm-number {
-  font-family: var(--font-serif);
-  font-size: 2.15rem;
-  font-weight: 600;
-  line-height: 1;
-  color: var(--sage);
-}
-
-.scicomm-metric-label {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ink-muted);
-}
-
 .scicomm-handle {
   font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-size: 1.48rem;
   font-weight: 600;
   color: var(--ink-primary);
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.65rem;
 }
 
 .scicomm-desc {
-  font-size: 0.89rem;
+  font-size: 0.91rem;
   color: var(--ink-secondary);
-  line-height: 1.62;
+  line-height: 1.66;
 }
 
 .scicomm-channels {
@@ -595,11 +688,11 @@ button {
 }
 
 .mono-date-badge {
-  font-family: var(--font-mono);
-  font-size: 0.69rem;
-  font-weight: 500;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   color: var(--bronze);
 }
 
@@ -866,8 +959,8 @@ button {
    ABA 2 — CURRÍCULO (LINHA DO TEMPO CURADA)
    ============================================================================ */
 .cv-header-card {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--line);
+  background-color: var(--bg-sand);
+  border: 1px solid #DFD5C5;
   border-radius: var(--radius-lg);
   padding: 1.85rem 2rem;
   margin-bottom: 1.5rem;
@@ -1031,6 +1124,11 @@ button {
   border-radius: var(--radius-md);
   padding: 1.15rem 1.35rem;
   transition: border-color var(--transition-fast);
+}
+
+.tl-item.is-current .tl-card {
+  background-color: #F2F6F3;
+  border-color: #D2E1D7;
 }
 
 .tl-card:hover {

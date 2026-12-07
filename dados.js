@@ -104,7 +104,6 @@ const DADOS_SITE = {
           lattes: "Lattes",
           orcid: "ORCID",
           linkedin: "LinkedIn",
-          bibtex: "BibTeX",
           links: "Links"
         }
       },
@@ -112,8 +111,6 @@ const DADOS_SITE = {
         divulgacao: {
           kicker: "Divulgação Científica",
           title: "@marinabastosmed",
-          metricValue: "+1.500",
-          metricLabel: "comunidade qualificada",
           description: "Projeto autoral de comunicação científica sobre Medicina Baseada em Evidências, bioestatística e leitura crítica de artigos para estudantes de Medicina, residentes e pesquisadores.",
           channels: ["Instagram", "TikTok", "YouTube"],
           ctaMediaKit: "Abrir Mídia Kit",
@@ -165,14 +162,19 @@ const DADOS_SITE = {
               summary: "Bolsista e coordenadora de equipe com 12 estudantes em intervenções semanais para pacientes com DRC. Prêmio de extensão universitária do projeto QualiRenal na UFSJ."
             },
             {
+              period: "2026 · INOVAÇÃO",
+              title: "Aplicativo Acolhe · Saúde Emocional na Medicina",
+              summary: "Cocriadora e primeira autora do aplicativo Acolhe, voltado à saúde emocional de estudantes de Medicina (Produção Técnica e Inovação no Lattes)."
+            },
+            {
+              period: "2024",
+              title: "Projeto Coração Feliz · Cardiologia Pediátrica (UFSJ)",
+              summary: "Fundadora e coordenadora de projeto comunitário voltado à educação em saúde cardiovascular pediátrica e apoio a famílias de crianças com cardiopatia congênita."
+            },
+            {
               period: "2023 – 2024 · LEI 6.102/2024",
               title: "Fortalecimento do Pré-Natal na Atenção Básica",
               summary: "Central unificada de marcação construída na extensão PROEX/UFSJ e incorporada como política pública permanente pela Lei Municipal nº 6.102/2024."
-            },
-            {
-              period: "2024 – 2026",
-              title: "Aplicativo Acolhe & Projeto Coração Feliz",
-              summary: "Cocriadora e primeira autora do app Acolhe (saúde emocional para estudantes de Medicina) e fundadora do projeto Coração Feliz (cardiopatia congênita)."
             },
             {
               period: "2023 – 2026",
@@ -644,7 +646,6 @@ const DADOS_SITE = {
           lattes: "Lattes CV",
           orcid: "ORCID",
           linkedin: "LinkedIn",
-          bibtex: "BibTeX",
           links: "Links"
         }
       },
@@ -652,8 +653,6 @@ const DADOS_SITE = {
         divulgacao: {
           kicker: "Science Communication",
           title: "@marinabastosmed",
-          metricValue: "1,500+",
-          metricLabel: "qualified community",
           description: "Authorial science communication initiative on Evidence-Based Medicine, biostatistics, and critical appraisal of clinical papers for medical students, residents, and researchers.",
           channels: ["Instagram", "TikTok", "YouTube"],
           ctaMediaKit: "Open Media Kit",
@@ -705,14 +704,19 @@ const DADOS_SITE = {
               summary: "Scholarship recipient coordinating a 12-student team delivering weekly interventions for CKD patients. University outreach award for the QualiRenal project at UFSJ."
             },
             {
+              period: "2026 · INNOVATION",
+              title: "Acolhe App · Emotional Health in Medical School",
+              summary: "Co-creator and first author of the Acolhe mobile app dedicated to medical students' emotional well-being (Technical Production & Innovation in Lattes)."
+            },
+            {
+              period: "2024",
+              title: "Happy Heart Project · Pediatric Cardiology (UFSJ)",
+              summary: "Founder and coordinator of a community outreach initiative on pediatric cardiovascular health and support for families of children with congenital heart disease."
+            },
+            {
               period: "2023 – 2024 · LAW 6,102/2024",
               title: "Strengthening Prenatal Care in Primary Health Care",
               summary: "Unified prenatal scheduling center built under PROEX/UFSJ outreach and enacted into permanent public policy via Municipal Law No. 6,102/2024."
-            },
-            {
-              period: "2024 – 2026",
-              title: "Acolhe App & Happy Heart Outreach",
-              summary: "Co-creator and first author of Acolhe (emotional-health app for medical students) and founder of Happy Heart (pediatric cardiology & congenital heart disease outreach)."
             },
             {
               period: "2023 – 2026",
